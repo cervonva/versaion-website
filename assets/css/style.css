@@ -58,6 +58,9 @@
 .bcb-steps-image{max-width:100%;height:auto;display:block;margin:0 auto}
 .bcb-badge-image{max-width:100%;height:auto;display:block;margin:0 auto}
 .tier-map-image{max-width:100%;height:auto;display:block;margin:0 auto}
-.tier-map-buttons{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:16px}
-.tier-map-buttons .button{text-align:center}
+
+
 .founder-signature{max-width:100%;height:auto;display:block;margin:0 auto}
+.closing-buttons{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:16px;margin-top:24px}
+.closing-buttons .button{margin-top:0}
+.closing-or{color:var(--ivory);font-family:var(--sans)}
