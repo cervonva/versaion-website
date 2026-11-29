@@ -9,8 +9,8 @@
 .freedom-diagram{max-width:960px;margin:0 auto}.freedom-beam{padding:17px 22px;border-bottom:5px solid var(--gold);background:var(--violet);color:var(--ivory);text-align:center;font:700 1.6rem/1.2 var(--serif)}.pillar-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;padding:0 24px 12px;border-bottom:8px solid var(--violet)}.pillar{display:grid;place-items:center;min-height:118px;padding:20px 12px;border:1px solid var(--violet);border-top:6px solid var(--gold);background:var(--ivory);color:var(--violet);font-weight:700;text-align:center}@media(max-width:800px){.pillar-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 
 /* Batch 1 layout and brand refinements */
-.wordmark{width:248px;height:auto}
-@media(max-width:800px){.wordmark{width:210px}}
+.wordmark{width:300px;height:auto}
+@media(max-width:800px){.wordmark{width:260px}}
 .founder-block{grid-template-columns:minmax(250px,.65fr) minmax(0,1.35fr)}
 .founder-profile{max-width:320px;text-align:center;background:var(--charcoal);border-radius:12px;padding:28px}
 .founder-identity{margin-top:20px}
@@ -31,7 +31,7 @@
 .footer-tag{font:1.7rem/1.25 var(--serif);max-width:100%;text-align:left;color:#FFFFFF;margin:0}
 .footer-tag em{font-style:italic}
 .footer-top{flex-direction:row;align-items:center;justify-content:space-between;gap:30px}
-.footer-mark{width:96px;background:transparent}
+.footer-mark{width:120px;background:transparent}
 .footer-bottom{border-top:0;margin-top:18px;padding-top:0;font-size:.78rem;display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-rows:auto auto;align-items:center;gap:16px;color:#FFFFFF}
 .footer-nav{justify-content:flex-start;gap:26px;color:#FFFFFF}
 .footer-nav a{text-decoration:none;color:inherit}
@@ -52,3 +52,4 @@
 .quote-card cite span:first-child{font-size:1rem;font-weight:700;color:var(--violet)}
 .quote-card{border:1px solid var(--violet);border-top:4px solid var(--gold);border-radius:12px;background:var(--pink)}
 .eyebrow, .kicker, .topline, .nav a, .footer-nav a, .footer-bottom, .lead, label, .field-label, input, select, textarea, .step-card .number, .offer-number, .small, .price-note, .areas, .question p, .radios label, .consent label, .button{font-family:var(--sans)}
+.eyebrow-gold{color:var(--gold)}
