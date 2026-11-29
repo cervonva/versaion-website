@@ -53,3 +53,4 @@
 .quote-card{border:1px solid var(--violet);border-top:4px solid var(--gold);border-radius:12px;background:var(--pink)}
 .eyebrow, .kicker, .topline, .nav a, .footer-nav a, .footer-bottom, .lead, label, .field-label, input, select, textarea, .step-card .number, .offer-number, .small, .price-note, .areas, .question p, .radios label, .consent label, .button{font-family:var(--sans)}
 .eyebrow-gold{color:var(--gold)}
+.freedom-pillars-image{max-width:100%;height:auto;display:block;margin:0 auto}
