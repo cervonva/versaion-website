@@ -54,3 +54,10 @@
 .eyebrow, .kicker, .topline, .nav a, .footer-nav a, .footer-bottom, .lead, label, .field-label, input, select, textarea, .step-card .number, .offer-number, .small, .price-note, .areas, .question p, .radios label, .consent label, .button{font-family:var(--sans)}
 .eyebrow-gold{color:var(--gold)}
 .freedom-pillars-image{max-width:100%;height:auto;display:block;margin:0 auto}
+.how-we-work-image{max-width:100%;height:auto;display:block;margin:0 auto}
+.bcb-steps-image{max-width:100%;height:auto;display:block;margin:0 auto}
+.bcb-badge-image{max-width:100%;height:auto;display:block;margin:0 auto}
+.tier-map-image{max-width:100%;height:auto;display:block;margin:0 auto}
+.tier-map-buttons{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:16px}
+.tier-map-buttons .button{text-align:center}
+.founder-signature{max-width:100%;height:auto;display:block;margin:0 auto}
